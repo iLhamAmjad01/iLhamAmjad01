@@ -57,7 +57,7 @@ My work leans toward products that need to look finished and behave predictably:
 ## Current Focus
 
 <!-- FOCUS:START -->
-Refining a component library built on Tailwind CSS and Radix primitives.
+Deepening Node.js and Express service design — validation, error handling, rate limiting.
 <!-- FOCUS:END -->
 
 *This line updates on a weekly schedule — see [`profile-update.yml`](.github/workflows/profile-update.yml).*
