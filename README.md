@@ -57,7 +57,7 @@ My work leans toward products that need to look finished and behave predictably:
 ## Current Focus
 
 <!-- FOCUS:START -->
-Deepening Node.js and Express service design — validation, error handling, rate limiting.
+Hardening JWT authentication flows across a multi-tenant MERN application.
 <!-- FOCUS:END -->
 
 *This line updates on a weekly schedule — see [`profile-update.yml`](.github/workflows/profile-update.yml).*
