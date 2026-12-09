@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Generate Profile Assets (snake + stats)
 
 on:
   schedule:
@@ -15,6 +15,9 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Generate snake animation
         uses: Platane/snk@v3
         id: snake-gif
@@ -23,7 +26,18 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
+            dist/snake-hacker.svg?color_snake=#00FF9C&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353&color_background=#0D1117
             dist/snake.gif?color_snake=#8B7CFF&color_dots=#1B1F2A,#2A2F42,#4F8CFF,#8B7CFF,#6C4CFF
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate stats, languages and activity cards
+        run: node .github/scripts/profile-stats.mjs "${{ github.repository_owner }}" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push generated files to output branch
         uses: crazy-max/ghaction-github-pages@v4
