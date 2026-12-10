@@ -100,9 +100,9 @@ Right now I'm going deeper into **Next.js**, **TypeScript** and **AI integration
 ## Contact
 
 <p align="center">
-  <a href="mailto:ilhamamjad4050@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email Ilham Amjad"/></a>
-  <a href="https://www.linkedin.com/in/ilham-amjad-bb5901257/"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Ilham Amjad on LinkedIn"/></a>
-  <a href="https://portfolio-updated-ilham-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=34D399" alt="Ilham Amjad's portfolio"/></a>
+  <a href="mailto:ilhamamjad4050@gmail.com"><img src="./assets/contact-email.svg" height="44" alt="Email: ilhamamjad4050@gmail.com"/></a>
+  <a href="https://www.linkedin.com/in/ilham-amjad-bb5901257/"><img src="./assets/contact-linkedin.svg" height="44" alt="Ilham Amjad on LinkedIn"/></a>
+  <a href="https://portfolio-updated-ilham-dev.vercel.app/"><img src="./assets/contact-portfolio.svg" height="44" alt="Ilham Amjad's portfolio"/></a>
 </p>
 
 <br/>
