@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="World Weather — Weather lookup for 50+ cities worldwide, with city search, live conditions from the Open-Meteo API and Mapbox maps.">
+<defs>
+  <radialGradient id="g" cx="1" cy="0" r="0.75"><stop offset="0" stop-color="#34D399" stop-opacity=".16"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <clipPath id="c"><rect width="600" height="300" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="600" height="300" fill="#0B1220"/>
+  <rect width="600" height="300" fill="url(#g)"/>
+  <rect x="32" y="0" width="48" height="3" fill="url(#rule)"/>
+</g>
+<rect x=".5" y=".5" width="599" height="299" rx="16" fill="none" stroke="#1E293B"/>
+<text x="32" y="48" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="2.5" fill="#34D399">API  /  FRONTEND</text>
+<text x="568" y="48" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#64748B">05</text>
+<text x="32" y="94" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#F1F5F9">World Weather</text>
+<text x="32" y="132" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="15.5" fill="#94A3B8">Weather lookup for 50+ cities worldwide, with city search,</text><text x="32" y="156" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="15.5" fill="#94A3B8">live conditions from the Open-Meteo API and Mapbox maps.</text>
+<rect x="32" y="208" width="98" height="26" rx="13" fill="#070B14" stroke="#1E293B"/><text x="81.0" y="225.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#CBD5E1">JavaScript</text><rect x="138.0" y="208" width="98" height="26" rx="13" fill="#070B14" stroke="#1E293B"/><text x="187.0" y="225.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#CBD5E1">Open-Meteo</text><rect x="244.0" y="208" width="68" height="26" rx="13" fill="#070B14" stroke="#1E293B"/><text x="277.8" y="225.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#CBD5E1">Mapbox</text><rect x="319.6" y="208" width="60" height="26" rx="13" fill="#070B14" stroke="#1E293B"/><text x="349.6" y="225.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#CBD5E1">HTML5</text>
+<line x1="32" y1="254" x2="568" y2="254" stroke="#1E293B"/>
+<text x="32" y="279" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#64748B">github.com/iLhamAmjad01/<tspan fill="#CBD5E1">weather-application</tspan></text>
+<text x="568" y="279" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#34D399">&#8599;</text>
+</svg>

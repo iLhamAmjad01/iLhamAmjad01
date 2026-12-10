@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Ilham Amjad — Full-Stack Developer, Founder, Technology Enthusiast. Building Digital Products. Engineering Real Solutions.">
+<defs>
+  <radialGradient id="glowE" cx="0.12" cy="0.05" r="0.55"><stop offset="0" stop-color="#10B981" stop-opacity=".22"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx="0.85" cy="0.95" r="0.5"><stop offset="0" stop-color="#38BDF8" stop-opacity=".16"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399" stop-opacity=".35"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".25"/></linearGradient>
+  <linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <linearGradient id="fadeR" x1="0" x2="1"><stop offset=".45" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+  <mask id="gridMask"><rect width="1280" height="420" fill="url(#fadeR)" transform="scale(-1,1) translate(-1280,0)"/></mask>
+  <clipPath id="clip"><rect width="1280" height="420" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1280" height="420" fill="#070B14"/>
+  <rect width="1280" height="420" fill="url(#grid)" mask="url(#gridMask)"/>
+  <rect width="1280" height="420" fill="url(#glowE)"/>
+  <rect width="1280" height="420" fill="url(#glowB)"/>
+  <line x1="860" y1="110" x2="960" y2="70" stroke="url(#edge)" stroke-width="1"/><line x1="960" y1="70" x2="1060" y2="140" stroke="url(#edge)" stroke-width="1"/><line x1="1060" y1="140" x2="1170" y2="95" stroke="url(#edge)" stroke-width="1"/><line x1="860" y1="110" x2="905" y2="230" stroke="url(#edge)" stroke-width="1"/><line x1="905" y1="230" x2="1015" y2="260" stroke="url(#edge)" stroke-width="1"/><line x1="1015" y1="260" x2="1130" y2="215" stroke="url(#edge)" stroke-width="1"/><line x1="1130" y1="215" x2="1170" y2="95" stroke="url(#edge)" stroke-width="1"/><line x1="1130" y1="215" x2="1220" y2="300" stroke="url(#edge)" stroke-width="1"/><line x1="1015" y1="260" x2="980" y2="345" stroke="url(#edge)" stroke-width="1"/><line x1="980" y1="345" x2="1100" y2="360" stroke="url(#edge)" stroke-width="1"/><line x1="1100" y1="360" x2="1220" y2="300" stroke="url(#edge)" stroke-width="1"/><line x1="905" y1="230" x2="840" y2="320" stroke="url(#edge)" stroke-width="1"/><line x1="840" y1="320" x2="980" y2="345" stroke="url(#edge)" stroke-width="1"/><line x1="1060" y1="140" x2="1130" y2="215" stroke="url(#edge)" stroke-width="1"/><line x1="960" y1="70" x2="905" y2="230" stroke="url(#edge)" stroke-width="1"/><circle cx="860" cy="110" r="4.5" fill="#34D399" fill-opacity="0.9"/><circle cx="960" cy="70" r="3.2" fill="#38BDF8" fill-opacity="0.55"/><circle cx="1060" cy="140" r="3.2" fill="#34D399" fill-opacity="0.55"/><circle cx="1170" cy="95" r="4.5" fill="#38BDF8" fill-opacity="0.9"/><circle cx="905" cy="230" r="3.2" fill="#34D399" fill-opacity="0.55"/><circle cx="1015" cy="260" r="3.2" fill="#38BDF8" fill-opacity="0.55"/><circle cx="1130" cy="215" r="4.5" fill="#34D399" fill-opacity="0.9"/><circle cx="1220" cy="300" r="3.2" fill="#38BDF8" fill-opacity="0.55"/><circle cx="980" cy="345" r="3.2" fill="#34D399" fill-opacity="0.55"/><circle cx="1100" cy="360" r="4.5" fill="#38BDF8" fill-opacity="0.9"/><circle cx="840" cy="320" r="3.2" fill="#34D399" fill-opacity="0.55"/><circle cx="1015" cy="260" r="11" fill="none" stroke="#34D399" stroke-opacity=".35"/><circle cx="1060" cy="140" r="11" fill="none" stroke="#38BDF8" stroke-opacity=".35"/>
+  <text x="72" y="96" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" letter-spacing="4" fill="#34D399">SOFTWARE ENGINEER &amp; BUILDER</text>
+  <text x="68" y="190" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="3" fill="#F1F5F9">ILHAM AMJAD</text>
+  <rect x="72" y="216" width="64" height="3" rx="1.5" fill="url(#rule)"/>
+  <text x="72" y="262" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="22" fill="#94A3B8">Full-Stack Developer <tspan fill="#64748B">|</tspan> Founder <tspan fill="#64748B">|</tspan> Technology Enthusiast</text>
+  <text x="72" y="300" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#F1F5F9">Building Digital Products. <tspan fill="#34D399">Engineering Real Solutions.</tspan></text>
+  <text x="72" y="368" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="1.5" fill="#64748B">ISLAMABAD, PAKISTAN  <tspan fill="#1E293B">/</tspan>  MERN  <tspan fill="#1E293B">/</tspan>  NEXT.JS  <tspan fill="#1E293B">/</tspan>  AI  <tspan fill="#1E293B">/</tspan>  MENTORTECHZ</text>
+</g>
+<rect x=".5" y=".5" width="1279" height="419" rx="20" fill="none" stroke="#1E293B"/>
+</svg>

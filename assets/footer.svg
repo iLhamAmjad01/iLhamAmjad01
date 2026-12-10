@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="110" viewBox="0 0 1280 110" role="img" aria-label="Ilham Amjad — Building Digital Products. Engineering Real Solutions.">
+<defs>
+  <linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="1.2" r="0.6"><stop offset="0" stop-color="#10B981" stop-opacity=".18"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="1280" height="110" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="1280" height="110" fill="#070B14"/><rect width="1280" height="110" fill="url(#glow)"/></g>
+<rect x=".5" y=".5" width="1279" height="109" rx="20" fill="none" stroke="#1E293B"/>
+<text x="640.0" y="50" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="5" fill="#94A3B8">ILHAM AMJAD</text>
+<rect x="616.0" y="62" width="48" height="2" fill="url(#rule)"/>
+<text x="640.0" y="88" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#64748B">Building Digital Products. Engineering Real Solutions.</text>
+</svg>
