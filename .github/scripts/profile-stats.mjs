@@ -8,11 +8,11 @@ const outDir = process.argv[3] || "dist";
 const token = process.env.GITHUB_TOKEN;
 
 const THEMES = {
-  dark:  { bg: "#0D1117", panel: "#161B22", border: "#30363D", a: "#A855F7", b: "#22D3EE", text: "#E6EDF3", dim: "#8B949E", grid: "#21262D" },
-  light: { bg: "#FFFFFF", panel: "#F6F8FA", border: "#D0D7DE", a: "#7C3AED", b: "#0891B2", text: "#1F2328", dim: "#656D76", grid: "#EAEEF2" },
+  dark:  { bg: "#0B1220", panel: "#070B14", border: "#1E293B", a: "#34D399", b: "#38BDF8", text: "#F1F5F9", dim: "#94A3B8", grid: "#1E293B" },
+  light: { bg: "#FFFFFF", panel: "#F8FAFC", border: "#E2E8F0", a: "#059669", b: "#0284C7", text: "#0F172A", dim: "#64748B", grid: "#E2E8F0" },
 };
 let C = THEMES.dark;
-const FONT = "'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif";
+const FONT = "Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif";
 const MONO = "'JetBrains Mono','Fira Code',Consolas,monospace";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const fmt = (n) => (n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(n));
@@ -56,7 +56,7 @@ function summarize(u) {
   const langs = {};
   for (const r of u.repositories.nodes)
     for (const e of r.languages.edges) {
-      langs[e.node.name] ??= { size: 0, color: e.node.color || "#A855F7" };
+      langs[e.node.name] ??= { size: 0, color: e.node.color || "#34D399" };
       langs[e.node.name].size += e.size;
     }
   const total = Object.values(langs).reduce((a, l) => a + l.size, 0) || 1;
@@ -86,9 +86,9 @@ function frame(w, h, title, body) {
   .grow{transform-origin:left;transform:scaleX(0);animation:grow 1s ease forwards}@keyframes grow{to{transform:scaleX(1)}}
   .rise{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:rise .6s ease forwards}@keyframes rise{to{transform:scaleY(1)}}
 </style>
-<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="14" fill="${C.bg}" stroke="${C.border}"/>
-<rect x="24" y="0" width="${w - 48}" height="3" rx="1.5" fill="url(#g)"/>
-<text x="24" y="40" font-size="17" font-weight="700" fill="${C.a}">${esc(title)}</text>
+<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="16" fill="${C.bg}" stroke="${C.border}"/>
+<rect x="24" y="0" width="48" height="3" fill="url(#g)"/>
+<text x="24" y="40" class="mono" font-size="12" letter-spacing="2.5" fill="${C.a}">${esc(title.toUpperCase())}</text>
 ${body}
 </svg>`;
 }
