@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Contribution Activity">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
+<style>
+  text{font-family:Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+  .fade{opacity:0;animation:in .5s ease forwards}
+  @keyframes in{to{opacity:1}}
+  .grow{transform-origin:left;transform:scaleX(0);animation:grow 1s ease forwards}@keyframes grow{to{transform:scaleX(1)}}
+  .rise{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:rise .6s ease forwards}@keyframes rise{to{transform:scaleY(1)}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="259" rx="16" fill="#0B1220" stroke="#1E293B"/>
+<rect x="24" y="0" width="48" height="3" fill="url(#g)"/>
+<text x="24" y="40" class="mono" font-size="12" letter-spacing="2.5" fill="#34D399">CONTRIBUTION ACTIVITY</text>
+<line x1="56" y1="220.0" x2="876" y2="220.0" stroke="#1E293B"/>
+<text x="46" y="224.0" text-anchor="end" font-size="11" fill="#94A3B8">0</text><line x1="56" y1="181.5" x2="876" y2="181.5" stroke="#1E293B"/>
+<text x="46" y="185.5" text-anchor="end" font-size="11" fill="#94A3B8">5</text><line x1="56" y1="143.0" x2="876" y2="143.0" stroke="#1E293B"/>
+<text x="46" y="147.0" text-anchor="end" font-size="11" fill="#94A3B8">10</text><line x1="56" y1="104.5" x2="876" y2="104.5" stroke="#1E293B"/>
+<text x="46" y="108.5" text-anchor="end" font-size="11" fill="#94A3B8">15</text><line x1="56" y1="66.0" x2="876" y2="66.0" stroke="#1E293B"/>
+<text x="46" y="70.0" text-anchor="end" font-size="11" fill="#94A3B8">20</text><rect x="631.5" y="196.9" width="10.7" height="23.1" rx="2" fill="url(#g)" class="rise" style="animation-delay:0.50s"/><rect x="836.5" y="66.0" width="10.7" height="154.0" rx="2" fill="url(#g)" class="rise" style="animation-delay:0.68s"/><text x="62.8" y="240" text-anchor="start" font-size="11" fill="#94A3B8">10-14</text><text x="472.8" y="240" text-anchor="middle" font-size="11" fill="#94A3B8">11-13</text><text x="869.2" y="240" text-anchor="end" font-size="11" fill="#94A3B8">12-12</text><text x="876" y="40" text-anchor="end" font-size="13" fill="#94A3B8">23 contributions · last 60 days</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230" role="img" aria-label="GitHub Stats">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
+<style>
+  text{font-family:Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+  .fade{opacity:0;animation:in .5s ease forwards}
+  @keyframes in{to{opacity:1}}
+  .grow{transform-origin:left;transform:scaleX(0);animation:grow 1s ease forwards}@keyframes grow{to{transform:scaleX(1)}}
+  .rise{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:rise .6s ease forwards}@keyframes rise{to{transform:scaleY(1)}}
+</style>
+<rect x="0.5" y="0.5" width="439" height="229" rx="16" fill="#0B1220" stroke="#1E293B"/>
+<rect x="24" y="0" width="48" height="3" fill="url(#g)"/>
+<text x="24" y="40" class="mono" font-size="12" letter-spacing="2.5" fill="#34D399">GITHUB STATS</text>
+<g class="fade" style="animation-delay:0.1s">
+<circle cx="30" cy="69.5" r="3.5" fill="url(#g)"/>
+<text x="44" y="74" font-size="13.5" fill="#F1F5F9">Contributions (last year)</text>
+<text x="416" y="74" font-size="13.5" font-weight="700" text-anchor="end" fill="#F1F5F9">92</text></g><g class="fade" style="animation-delay:0.18s">
+<circle cx="30" cy="90.5" r="3.5" fill="url(#g)"/>
+<text x="44" y="95" font-size="13.5" fill="#F1F5F9">Commits (last year)</text>
+<text x="416" y="95" font-size="13.5" font-weight="700" text-anchor="end" fill="#F1F5F9">83</text></g><g class="fade" style="animation-delay:0.26s">
+<circle cx="30" cy="111.5" r="3.5" fill="url(#g)"/>
+<text x="44" y="116" font-size="13.5" fill="#F1F5F9">Pull requests</text>
+<text x="416" y="116" font-size="13.5" font-weight="700" text-anchor="end" fill="#F1F5F9">0</text></g><g class="fade" style="animation-delay:0.33999999999999997s">
+<circle cx="30" cy="132.5" r="3.5" fill="url(#g)"/>
+<text x="44" y="137" font-size="13.5" fill="#F1F5F9">Issues</text>
+<text x="416" y="137" font-size="13.5" font-weight="700" text-anchor="end" fill="#F1F5F9">0</text></g><g class="fade" style="animation-delay:0.42000000000000004s">
+<circle cx="30" cy="153.5" r="3.5" fill="url(#g)"/>
+<text x="44" y="158" font-size="13.5" fill="#F1F5F9">Stars earned</text>
+<text x="416" y="158" font-size="13.5" font-weight="700" text-anchor="end" fill="#F1F5F9">0</text></g><g class="fade" style="animation-delay:0.5s">
+<circle cx="30" cy="174.5" r="3.5" fill="url(#g)"/>
+<text x="44" y="179" font-size="13.5" fill="#F1F5F9">Public repos</text>
+<text x="416" y="179" font-size="13.5" font-weight="700" text-anchor="end" fill="#F1F5F9">18</text></g><g class="fade" style="animation-delay:0.58s">
+<circle cx="30" cy="195.5" r="3.5" fill="url(#g)"/>
+<text x="44" y="200" font-size="13.5" fill="#F1F5F9">Followers</text>
+<text x="416" y="200" font-size="13.5" font-weight="700" text-anchor="end" fill="#F1F5F9">0</text></g>
+</svg>
